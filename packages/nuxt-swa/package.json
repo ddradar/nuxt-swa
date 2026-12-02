@@ -40,18 +40,18 @@
     "test:types": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@nuxt/kit": "^4.6.4"
+    "@nuxt/kit": "^4.7.0"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/module-builder": "^1.0.4",
-    "@nuxt/schema": "^4.6.4",
+    "@nuxt/schema": "^4.7.0",
     "@nuxt/test-utils": "^4.4.0",
     "@types/node": "20.x",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.6.0",
     "happy-dom": "^21.0.4",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.0",
     "vitest": "^5.1.2"
   }
 }
