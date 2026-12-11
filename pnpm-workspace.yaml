@@ -2,20 +2,19 @@ packages:
   - packages/*
   - docs
 overrides:
-  "@azure/monitor-opentelemetry": ^1.20.1
-  "@opentelemetry/auto-instrumentations-node": ^0.79.0
-  "@opentelemetry/exporter-trace-otlp-http": ^0.221.0
-  "@opentelemetry/otlp-exporter-base": ^0.221.0
-  "@opentelemetry/otlp-transformer": ^0.221.0
-  "@opentelemetry/sdk-node": ^0.221.0
-  adm-zip: ^0.6.1
-  protobufjs: ^8.7.1
+  "@azure/static-web-apps-cli@2.1.0>adm-zip": ^0.6.1
+  "@microlabs/otel-cf-workers@1.0.0-rc.52>@opentelemetry/exporter-trace-otlp-http": ^0.221.0
+  "@microlabs/otel-cf-workers@1.0.0-rc.52>@opentelemetry/otlp-exporter-base": ^0.221.0
+  "@microlabs/otel-cf-workers@1.0.0-rc.52>@opentelemetry/otlp-transformer": ^0.221.0
+  nitro-opentelemetry@0.10.3>@azure/monitor-opentelemetry: ^1.21.0
+  nitro-opentelemetry@0.10.3>@opentelemetry/sdk-node: ^0.221.0
 shamefullyHoist: true
 allowBuilds:
   "@parcel/watcher": true
   better-sqlite3: true
   esbuild: true
   keytar: true
+  protobufjs: false
   sharp: true
   unrs-resolver: true
   vue-demi: false
