@@ -17,7 +17,7 @@
     "@iconify-json/lucide": "^1.2.168",
     "@iconify-json/simple-icons": "^1.2.107",
     "@iconify-json/vscode-icons": "^1.2.108",
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/image": "^2.2.1",
     "@nuxt/ui": "^4.13.3",
